@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Voxelcraft FPS</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="overlay">
+      <h1>Voxelcraft</h1>
+      <p>Minecraft tarzı voxel FPS prototipi</p>
+      <ul>
+        <li>W/A/S/D: Hareket</li>
+        <li>Space: Zıpla</li>
+        <li>Fare: Bakış</li>
+        <li>Sol tık: Blok kır / düşmana ateş et</li>
+        <li>Sağ tık: Blok yerleştir</li>
+      </ul>
+      <button id="startBtn">Oyunu Başlat</button>
+    </div>
+
+    <div id="hud" class="hidden">
+      <div class="stat">Can: <span id="hp">100</span></div>
+      <div class="stat">Skor: <span id="score">0</span></div>
+      <div id="crosshair">+</div>
+    </div>
+
+    <script type="module" src="game.js"></script>
+  </body>
+</html>
